@@ -1,8 +1,8 @@
 """Google Play scraper API: Scrapy spider example.
 
 Runs DataGuru's Google Play APIs and prints the JSON they return:
-  - Google Play Store App Details: $0.0022 per successful request ($2.20 per 1,000)
-  - Google Play Store Search: $0.0012 per successful request ($1.20 per 1,000)
+  - Google Play Store App Details: $0.0021 per successful request ($2.10 per 1,000)
+  - Google Play Store Search: $0.0021 per successful request ($2.10 per 1,000)
 
 Setup:
     pip install -r requirements.txt
