@@ -45,7 +45,7 @@ Scrape Google Play Store app metadata, developer contact info, pricing, installs
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/playstore/app`
 - Price: $0.0021 per successful request ($2.10 per 1,000)
-- Rate limit: 60 requests/minute
+- Rate limit: 100 requests/minute
 - Page and live playground: https://dataguru.cc/apis/playstore-app/
 - Documentation: https://dataguru.cc/documentation/playstore-app/
 
@@ -278,7 +278,7 @@ Search the Google Play Store by keyword and scrape app results including package
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/playstore/search`
 - Price: $0.0021 per successful request ($2.10 per 1,000)
-- Rate limit: 60 requests/minute
+- Rate limit: 100 requests/minute
 - Page and live playground: https://dataguru.cc/apis/playstore-search/
 - Documentation: https://dataguru.cc/documentation/playstore-search/
 
